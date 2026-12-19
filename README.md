@@ -1,84 +1,92 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Thim Core Advanced"></p>
+<div align="center">
 
-<p align="center"><a href="https://github.com/ThimDev/Thim-Core-Advanced/releases/latest/download/ThimCoreAdvanced.dll"><img src="assets/download.svg" height="56" alt="Télécharger ThimCoreAdvanced.dll"></a></p>
+# $\color{#7CC8FF}{\textsf{\Huge Thim Core Advanced}}$
 
-Thim Core Advanced est un plugin serveur pour Nova-Life Amboise. Il regroupe les outils de gestion courante du serveur et ajoute des modules de surveillance liés à l'économie, aux inventaires et au temps de jeu.
+**Tout ton serveur Nova-Life dans un seul plugin, avec la surveillance de l'économie en plus.**
 
-Le plugin fonctionne avec une clé de licence valide. Sans activation, les modules restent désactivés.
+[**Télécharger ThimCoreAdvanced.dll**](https://github.com/ThimDev/Thim-Core-Advanced/releases/latest/download/ThimCoreAdvanced.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/8DG7AsMDC)
 
-<p align="center"><img src="assets/features.svg" width="100%" alt="Fonctionnalités"></p>
-
-## Commandes principales
-
-Le préfixe `core` est utilisé par défaut et peut être modifié dans la configuration.
-
-| Commande | Fonction |
-| --- | --- |
-| `/core panel` | Ouvrir le panneau de gestion |
-| `/core admin` | Ouvrir le panneau d'administration |
-| `/core annonce <message>` | Diffuser une annonce |
-| `/core clearlag` | Lancer un nettoyage immédiat |
-| `/core restart [secondes] [raison]` | Programmer un redémarrage |
-| `/core maintenance on\|off [raison]` | Gérer le mode maintenance |
-| `/core stats` | Afficher les statistiques |
-| `/core heure <0-23>` | Régler l'heure de référence |
-| `/core meteo <type>` | Appliquer une météo |
-| `/core reload` | Recharger la configuration |
-| `/core aide` | Afficher l'aide des commandes |
-| `/pub [message]` | Publier une annonce d'entreprise |
-| `/sondage` | Créer et gérer un sondage |
-| `/vote [numéro]` | Participer au sondage actif |
-| `/event` | Créer et gérer un événement |
-| `/uptime` | Afficher le temps de fonctionnement |
-| `/serverinfo` | Afficher l'état du serveur |
-
-## Gestion de la licence
-
-Les commandes suivantes doivent être exécutées depuis la console du serveur :
-
-```text
-coreadv.license.add <cle>
-coreadv.license.remove <cle>
-coreadv.license.list
-```
-
-Une clé ne doit jamais être publiée dans un dépôt, une capture d'écran ou un rapport de problème.
-
-## Modules avancés
-
-### Surveillance de l'argent
-
-Le plugin compare l'évolution de la fortune des joueurs et signale les variations dépassant les seuils configurés. Une déconnexion automatique peut être activée. Le système détecte et signale les variations, mais ne modifie pas directement l'argent du joueur.
-
-### Surveillance des inventaires
-
-Les changements inhabituels dans les inventaires peuvent être enregistrés et signalés au staff selon les limites définies dans la configuration.
-
-### Suivi de l'économie
-
-Le plugin conserve des statistiques sur l'argent en circulation, permet d'identifier les personnages les plus fortunés et peut signaler une hausse anormale de l'économie globale.
-
-### Temps de jeu
-
-Le temps passé en jeu est enregistré par personnage. Une récompense de fidélité peut être configurée.
-
-## Installation
-
-1. Arrête le serveur.
-2. Place `ThimCoreAdvanced.dll` dans le dossier `Plugins`.
-3. Redémarre le serveur.
-
-La procédure complète est dans [INSTALLATION.md](INSTALLATION.md).
-
-## Compatibilité
-
-- Nova-Life Amboise
-- Plugin serveur autonome, aucune dépendance
-
-## Distribution
-
-La DLL compilée est disponible dans les [Releases](../../releases). Le code source n'est pas publié.
+</div>
 
 ---
 
-<p align="center"><sub>Créé &amp; imaginé par Thimoute · Propulsé par CookYourServ · <a href="https://discord.gg/8DG7AsMDC">Support Discord</a></sub></p>
+Une dizaine de plugins remplacés par un seul : annonces, météo, redémarrages, événements, modération.
+Et par-dessus, $\color{#7CC8FF}{\textsf{Advanced}}$ garde un œil sur **l'argent**, **les inventaires** et **l'économie** de ton serveur.
+
+> [!IMPORTANT]
+> Le plugin demande une **clé de licence**. Sans clé, les modules restent éteints.
+
+## $\color{#7CC8FF}{\textsf{Ce qu'il fait}}$
+
+**Le quotidien du serveur**
+- Annonces, messages d'accueil et rotations automatiques
+- Jour, nuit et météo réglables
+- Redémarrages programmés, mode maintenance, nettoyage anti-lag
+- Événements, sondages et votes
+- Modération du chat, joueurs inactifs, limite de connexions
+- Tout remonte sur **Discord**
+
+**La surveillance** $\color{#7CC8FF}{\textsf{Advanced}}$
+- $\color{#F5C542}{\textsf{Argent}}$ : une fortune qui grimpe d'un coup est signalée au staff
+- $\color{#F5C542}{\textsf{Inventaires}}$ : les changements anormaux sont enregistrés
+- $\color{#F5C542}{\textsf{Économie}}$ : argent en circulation et joueurs les plus riches
+- $\color{#F5C542}{\textsf{Temps de jeu}}$ : suivi par personnage, avec une récompense de fidélité
+
+## $\color{#7CC8FF}{\textsf{Commandes}}$
+
+| Commande | Ce que ça fait |
+| --- | --- |
+| `/core panel` | Ouvre le panneau de gestion |
+| `/core admin` | Ouvre l'administration |
+| `/core annonce <message>` | Envoie une annonce |
+| `/core restart [secondes] [raison]` | Programme un redémarrage |
+| `/core maintenance on\|off` | Active ou coupe la maintenance |
+| `/core clearlag` | Nettoie le sol tout de suite |
+| `/event` · `/sondage` · `/vote` | Événements et sondages |
+
+<details>
+<summary><b>Toutes les commandes</b></summary>
+
+| Commande | Ce que ça fait |
+| --- | --- |
+| `/core stats` | Statistiques du serveur |
+| `/core heure <0-23>` | Règle l'heure |
+| `/core meteo <type>` | Change la météo |
+| `/core reload` | Recharge la configuration |
+| `/core aide` | Aide des commandes |
+| `/pub [message]` | Annonce d'entreprise |
+| `/uptime` | Temps de fonctionnement |
+| `/serverinfo` | État du serveur |
+
+Le préfixe `core` se change dans la configuration.
+</details>
+
+## $\color{#7CC8FF}{\textsf{Licence}}$
+
+Depuis la **console du serveur** :
+
+```text
+coreadv.license.add <cle>
+coreadv.license.list
+coreadv.license.remove <cle>
+```
+
+> [!CAUTION]
+> Ne publie jamais ta clé : ni dans un dépôt, ni sur une capture, ni dans un ticket.
+
+## $\color{#7CC8FF}{\textsf{Installation}}$
+
+1. Arrête le serveur.
+2. Glisse `ThimCoreAdvanced.dll` dans le dossier `Plugins`.
+3. Relance.
+4. Active ta clé avec `coreadv.license.add`.
+
+Le guide complet est dans [INSTALLATION.md](INSTALLATION.md).
+
+---
+
+<div align="center">
+
+<sub>Créé &amp; imaginé par **Thimoute** · Propulsé par **CookYourServ**</sub>
+
+</div>
