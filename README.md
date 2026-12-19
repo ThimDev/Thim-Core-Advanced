@@ -2,7 +2,7 @@
 
 # $\color{#7CC8FF}{\textsf{\Huge Thim Core Advanced}}$
 
-**Tout ton serveur Nova-Life dans un seul plugin, avec la surveillance de l'économie en plus.**
+**Le plugin de gestion de serveur Nova-Life, avec un suivi de l'économie.**
 
 [**Télécharger ThimCoreAdvanced.dll**](https://github.com/ThimDev/Thim-Core-Advanced/releases/latest/download/ThimCoreAdvanced.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/8DG7AsMDC)
 
@@ -10,33 +10,33 @@
 
 ---
 
-Une dizaine de plugins remplacés par un seul : annonces, météo, redémarrages, événements, modération.
-Et par-dessus, $\color{#7CC8FF}{\textsf{Advanced}}$ garde un œil sur **l'argent**, **les inventaires** et **l'économie** de ton serveur.
+J'ai regroupé ici les annonces, la météo, les redémarrages, les événements et la modération.
+La version $\color{#7CC8FF}{\textsf{Advanced}}$ ajoute un suivi de **l'argent** et des **inventaires** des joueurs.
 
 > [!IMPORTANT]
-> Le plugin demande une **clé de licence**. Sans clé, les modules restent éteints.
+> Il faut une **clé de licence**. Sans elle, aucun module ne démarre.
 
-## $\color{#7CC8FF}{\textsf{Ce qu'il fait}}$
+## $\color{#7CC8FF}{\textsf{Fonctionnalités}}$
 
-**Le quotidien du serveur**
+**Gestion du serveur**
 - Annonces, messages d'accueil et rotations automatiques
 - Jour, nuit et météo réglables
 - Redémarrages programmés, mode maintenance, nettoyage anti-lag
 - Événements, sondages et votes
 - Modération du chat, joueurs inactifs, limite de connexions
-- Tout remonte sur **Discord**
+- Logs envoyés sur **Discord**
 
-**La surveillance** $\color{#7CC8FF}{\textsf{Advanced}}$
-- $\color{#F5C542}{\textsf{Argent}}$ : une fortune qui grimpe d'un coup est signalée au staff
-- $\color{#F5C542}{\textsf{Inventaires}}$ : les changements anormaux sont enregistrés
-- $\color{#F5C542}{\textsf{Économie}}$ : argent en circulation et joueurs les plus riches
-- $\color{#F5C542}{\textsf{Temps de jeu}}$ : suivi par personnage, avec une récompense de fidélité
+**Suivi** $\color{#7CC8FF}{\textsf{Advanced}}$
+- $\color{#F5C542}{\textsf{Argent}}$ : le staff est prévenu quand un joueur gagne trop d'un coup
+- $\color{#F5C542}{\textsf{Inventaires}}$ : les gros changements sont notés
+- $\color{#F5C542}{\textsf{Économie}}$ : argent en circulation, classement des plus riches
+- $\color{#F5C542}{\textsf{Temps de jeu}}$ : compté par personnage, récompense possible
 
 ## $\color{#7CC8FF}{\textsf{Commandes}}$
 
-| Commande | Ce que ça fait |
+| Commande | Rôle |
 | --- | --- |
-| `/core panel` | Ouvre le panneau de gestion |
+| `/core panel` | Panneau de gestion |
 | `/core admin` | Ouvre l'administration |
 | `/core annonce <message>` | Envoie une annonce |
 | `/core restart [secondes] [raison]` | Programme un redémarrage |
@@ -47,7 +47,7 @@ Et par-dessus, $\color{#7CC8FF}{\textsf{Advanced}}$ garde un œil sur **l'argent
 <details>
 <summary><b>Toutes les commandes</b></summary>
 
-| Commande | Ce que ça fait |
+| Commande | Rôle |
 | --- | --- |
 | `/core stats` | Statistiques du serveur |
 | `/core heure <0-23>` | Règle l'heure |
@@ -72,16 +72,16 @@ coreadv.license.remove <cle>
 ```
 
 > [!CAUTION]
-> Ne publie jamais ta clé : ni dans un dépôt, ni sur une capture, ni dans un ticket.
+> Ne partage pas ta clé, même sur une capture d'écran.
 
 ## $\color{#7CC8FF}{\textsf{Installation}}$
 
 1. Arrête le serveur.
-2. Glisse `ThimCoreAdvanced.dll` dans le dossier `Plugins`.
-3. Relance.
-4. Active ta clé avec `coreadv.license.add`.
+2. Mets `ThimCoreAdvanced.dll` dans `Plugins`.
+3. Redémarre.
+4. Ajoute ta clé avec `coreadv.license.add`.
 
-Le guide complet est dans [INSTALLATION.md](INSTALLATION.md).
+Détails dans [INSTALLATION.md](INSTALLATION.md).
 
 ---
 
