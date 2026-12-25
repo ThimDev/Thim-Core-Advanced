@@ -4,7 +4,7 @@
 
 **Le plugin de gestion de serveur Nova-Life, avec un suivi de l'économie.**
 
-[**Télécharger ThimCoreAdvanced.dll**](https://github.com/ThimDev/Thim-Core-Advanced/releases/latest/download/ThimCoreAdvanced.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/8DG7AsMDC)
+[**Télécharger ThimCoreAdvanced.dll**](https://github.com/ThimDev/Thim-Core-Advanced/releases/latest/download/ThimCoreAdvanced.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/4T2pZX9kYu)
 
 </div>
 
